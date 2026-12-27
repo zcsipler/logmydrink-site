@@ -3,18 +3,83 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LogMyDrink</title>
-<link rel="stylesheet" href="style.css">
+<title>CSIPLER-MATRIX Bt.</title>
+<meta name="description" content="CSIPLER-MATRIX Betéti Társaság, Budapest, Hungary. Construction, renovation and mobile apps.">
+<style>
+:root{--bg:#fff;--text:#1c1c1e;--muted:#5f6368;--accent:#14786c;--hot:#b4560f;--line:#e3e3e6;--panel:#f3f7f6}
+@media(prefers-color-scheme:dark){:root{--bg:#0d0f12;--text:#f2f2f4;--muted:#a3a8ae;--accent:#45c2b1;--hot:#f0a35c;--line:#2a2e34;--panel:#151a1e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+header,main,footer{max-width:960px;margin:0 auto;padding:0 20px}
+header{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:baseline;padding-top:28px;padding-bottom:28px}
+header strong{font-size:18px}nav{display:flex;gap:18px}
+a{color:var(--accent)}a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+section{padding:36px 0 64px}section+section{border-top:1px solid var(--line)}
+.title{font-size:clamp(28px,5vw,44px);line-height:1.15;letter-spacing:-.02em;margin:0 0 16px;max-width:20em;text-wrap:balance}
+.lead{font-size:19px;color:var(--muted);margin:0 0 40px}
+.app{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;background:var(--panel);border-radius:16px;padding:32px}
+h3{font-size:22px;margin:0 0 4px}h4{font-size:19px;margin:0 0 4px}.field{border-top:1px solid var(--line);padding:24px 0 36px}.field p{margin:0;max-width:62ch}.fh{border-top:1px solid var(--line);padding-top:24px;margin-bottom:16px}.q{font-weight:600;margin:0 0 12px}
+.links{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0}
+figure{margin:0;min-width:0}svg{width:100%;height:auto;display:block}figcaption{font-size:14px;color:var(--muted)}
+svg path{fill:none;stroke-width:4;stroke-linecap:round}.past{stroke:var(--accent)}.next{stroke:var(--hot)}.without{stroke:var(--accent);stroke-dasharray:2 10}
+.axis{stroke:var(--line);stroke-width:2}.now{stroke:var(--muted);stroke-dasharray:4 5}.dot{fill:var(--accent)}.peak{fill:var(--hot)}
+svg text{fill:var(--muted);font-size:19px}svg .hot{fill:var(--hot)}
+.dh{margin:44px 0 8px}dl{margin:0}dl div{display:grid;grid-template-columns:260px 1fr;gap:16px;padding:10px 0;border-top:1px solid var(--line)}
+dt{color:var(--muted)}dd{margin:0;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);padding-top:20px;padding-bottom:40px;color:var(--muted);font-size:15px}
+@media(max-width:720px){.app{grid-template-columns:1fr;padding:22px}dl div{grid-template-columns:1fr;gap:0}}
+</style>
 </head>
 <body>
+<header><strong>CSIPLER-MATRIX Bt.</strong><nav><a href="#en">English</a><a href="#hu" lang="hu">Magyar</a></nav></header>
 <main>
-<h1>LogMyDrink</h1>
-<p>Where would the next drink take you, and when? · Hová vinné a szintedet a következő ital, és mikor?</p>
-<ul>
-<li><a href="privacy/">Privacy Policy · Adatvédelmi nyilatkozat</a></li>
-<li><a href="support/">Support · Támogatás</a></li>
-<li><a href="terms/">Terms of Use · Felhasználási feltételek</a></li>
-</ul>
+<section id="en" lang="en">
+<h1 class="title">Construction, renovation and mobile apps, from Budapest.</h1>
+<p class="lead">CSIPLER-MATRIX Betéti Társaság is a Hungarian limited partnership working in two fields.</p>
+<article class="field"><h3>Construction and renovation</h3><p>We carry out and organise construction and renovation work.</p></article>
+<h3 class="fh">Mobile apps</h3>
+<article class="app">
+<div><h4>LogMyDrink</h4><p class="q">Where would the next drink take you, and when?</p><p>Our app for keeping an eye on your own drinking. Log what you drink and see an estimate of where the evening is heading. Look back over weeks and months to notice your own patterns. For iPhone and Android, for adults aged 18 and over. We run no server: your entries stay on your phone and in your own cloud account.</p>
+<p class="links"><a href="support/">Support</a><a href="privacy/">Privacy Policy</a><a href="terms/">Terms of Use</a></p></div>
+<figure><svg viewBox="0 0 640 240" role="img" aria-label="Illustration of an estimated level over time, with and without another drink">
+<line x1="20" y1="200" x2="620" y2="200" class="axis"/>
+<path d="M20 200 C60 200 80 118 130 112 C175 107 205 128 240 140" class="past"/>
+<path d="M240 140 C330 168 380 188 420 200" class="without"/>
+<path d="M240 140 C270 128 290 58 340 54 C410 50 500 150 600 200" class="next"/>
+<line x1="240" y1="30" x2="240" y2="200" class="now"/>
+<circle cx="240" cy="140" r="7" class="dot"/><circle cx="340" cy="54" r="5" class="peak"/>
+<text x="240" y="22" text-anchor="middle">now</text>
+<text x="354" y="44" class="hot">with another drink</text>
+<text x="420" y="224" text-anchor="middle">without</text>
+</svg><figcaption>Illustration. The app shows an estimate, not a measurement.</figcaption></figure>
+</article>
+<h3 class="dh">Company details</h3>
+<dl><div><dt>Legal name</dt><dd>CSIPLER-MATRIX Betéti Társaság</dd></div><div><dt>Short name</dt><dd>CSIPLER-MATRIX Bt.</dd></div><div><dt>Legal form</dt><dd>Limited partnership (betéti társaság)</dd></div><div><dt>Registered address</dt><dd>1116 Budapest, Bükköny utca 26. 9. em. 93., Hungary</dd></div><div><dt>Company registration number</dt><dd>01-06-789568</dd></div><div><dt>Tax number</dt><dd>25300235-1-43</dd></div><div><dt>EU VAT number</dt><dd>HU25300235</dd></div><div><dt>Email</dt><dd><a href="mailto:logmydrink.app@gmail.com">logmydrink.app@gmail.com</a></dd></div><div><dt>Website hosting</dt><dd>GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA</dd></div></dl>
+</section>
+<section id="hu" lang="hu">
+<h2 class="title">Kivitelezés, felújítás és mobilappok, Budapestről.</h2>
+<p class="lead">A CSIPLER-MATRIX Betéti Társaság két területen dolgozó magyar cég.</p>
+<article class="field"><h3>Kivitelezés és felújítás</h3><p>Építési és felújítási munkákat végzünk és szervezünk.</p></article>
+<h3 class="fh">Mobilappok</h3>
+<article class="app">
+<div><h4>LogMyDrink</h4><p class="q">Hová vinné a szintedet a következő ital, és mikor?</p><p>Appunk, amellyel szemmel tarthatod, mennyit iszol. Vidd fel az italaidat, és becslést kapsz arról, merre tart az este. Heteket és hónapokat visszanézve a saját mintáidat is észreveheted. iPhone-ra és Androidra, 18 éven felülieknek. Nincs szerverünk: amit felviszel, a telefonodon és a saját felhőfiókodban marad.</p>
+<p class="links"><a href="support/">Támogatás</a><a href="privacy/">Adatvédelmi nyilatkozat</a><a href="terms/">Felhasználási feltételek</a></p></div>
+<figure><svg viewBox="0 0 640 240" role="img" aria-label="Illusztráció: a becsült szint időbeli alakulása még egy itallal és anélkül">
+<line x1="20" y1="200" x2="620" y2="200" class="axis"/>
+<path d="M20 200 C60 200 80 118 130 112 C175 107 205 128 240 140" class="past"/>
+<path d="M240 140 C330 168 380 188 420 200" class="without"/>
+<path d="M240 140 C270 128 290 58 340 54 C410 50 500 150 600 200" class="next"/>
+<line x1="240" y1="30" x2="240" y2="200" class="now"/>
+<circle cx="240" cy="140" r="7" class="dot"/><circle cx="340" cy="54" r="5" class="peak"/>
+<text x="240" y="22" text-anchor="middle">most</text>
+<text x="354" y="44" class="hot">még egy itallal</text>
+<text x="420" y="224" text-anchor="middle">anélkül</text>
+</svg><figcaption>Illusztráció. Az app becslést mutat, nem mérést.</figcaption></figure>
+</article>
+<h3 class="dh">Cégadatok</h3>
+<dl><div><dt>Cégnév</dt><dd>CSIPLER-MATRIX Betéti Társaság</dd></div><div><dt>Rövidített név</dt><dd>CSIPLER-MATRIX Bt.</dd></div><div><dt>Cégforma</dt><dd>Betéti társaság</dd></div><div><dt>Székhely</dt><dd>1116 Budapest, Bükköny utca 26. 9. em. 93.</dd></div><div><dt>Cégjegyzékszám</dt><dd>01-06-789568</dd></div><div><dt>Adószám</dt><dd>25300235-1-43</dd></div><div><dt>Közösségi adószám</dt><dd>HU25300235</dd></div><div><dt>E-mail</dt><dd><a href="mailto:logmydrink.app@gmail.com">logmydrink.app@gmail.com</a></dd></div><div><dt>Tárhelyszolgáltató</dt><dd>GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA</dd></div></dl>
+</section>
 </main>
+<footer>© 2026 CSIPLER-MATRIX Betéti Társaság</footer>
 </body>
 </html>
